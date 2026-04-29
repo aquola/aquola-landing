@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Aquola">
+  <title>Aquola</title>
+  <style>
+    .mark { fill: #0F766E; }
+    .fish { fill: #fef3c7; }
+    @media (prefers-color-scheme: dark) {
+      .mark { fill: #5eead4; }
+      .fish { fill: #134E4A; }
+    }
+  </style>
+  <circle class="mark" cx="14" cy="16" r="13"/>
+  <rect class="mark" x="26" y="2" width="4" height="28" rx="1.5"/>
+  <g transform="translate(14,16) scale(0.5)">
+    <path class="fish" d="M14,0 C14,-7 10,-10 3,-10 C-3,-10 -8,-7 -9,-3 L-16,-10 L-11,0 L-16,10 L-9,3 C-8,7 -3,10 3,10 C10,10 14,7 14,0 Z"/>
+  </g>
+</svg>

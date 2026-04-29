@@ -1,0 +1,7 @@
+services:
+  landing:
+    build: .
+    container_name: aquola_landing
+    ports:
+      - "8080:80"
+    restart: unless-stopped
